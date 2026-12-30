@@ -24,3 +24,7 @@ npm run build
 ```
 
 Hasil build di `dist/`, dideploy ke GitHub Pages lewat branch `gh-pages`.
+
+Catatan: entry sumber adalah `app.html`. `index.html` di root adalah hasil
+build satu file (JS+CSS tertanam, tanpa aset eksternal) supaya GitHub Pages
+tampil dari cabang mana pun yang dipilih sebagai sumber Pages.
