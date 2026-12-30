@@ -72,7 +72,7 @@ export const SkillsApp: React.FC<SkillsAppProps> = ({ currentLang }) => {
               : 'bg-[#b0b0b0] border-t-gray-300 border-l-gray-300 border-r-gray-600 text-gray-700'
           }`}
         >
-          {t.skillsTabs.env}
+          {t.skillsTabs.environment}
         </button>
       </div>
 
@@ -111,7 +111,7 @@ export const SkillsApp: React.FC<SkillsAppProps> = ({ currentLang }) => {
                 </div>
                 <div className="flex justify-between">
                   <span className="text-gray-600">Subsystem & Runtime:</span>
-                  <span className="font-mono font-bold text-black">{t.personal.systemSpecs.directX}</span>
+                  <span className="font-mono font-bold text-black">{t.personal.systemSpecs.systemType}</span>
                 </div>
               </div>
             </fieldset>

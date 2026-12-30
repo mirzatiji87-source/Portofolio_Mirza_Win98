@@ -16,6 +16,7 @@ import { Language } from '../../types/portfolio';
 import { TRANSLATIONS } from '../../data/translations';
 import { soundFx } from '../../utils/soundEffects';
 import { RetroIcon } from '../RetroIcon';
+import { CERTIFICATE_IMAGES } from '../../data/certificates';
 
 interface FastCVProps {
   currentLang: Language;
@@ -214,7 +215,9 @@ export const FastCV: React.FC<FastCVProps> = ({ currentLang }) => {
                 <div>
                   <div className="font-semibold text-gray-900">{cert.name}</div>
                   <div className="text-[10px] text-gray-500">{cert.issuer} • {cert.badgeId}</div>
-                  <a href={`./sertifikat/${idx}.jpg`} target="_blank" rel="noopener"><img src={`./sertifikat/${idx}.jpg`} alt={cert.name} loading="lazy" className="mt-1 w-full max-w-[240px] border" /></a>
+                  {CERTIFICATE_IMAGES[idx] && (
+                    <a href={CERTIFICATE_IMAGES[idx]} target="_blank" rel="noopener"><img src={CERTIFICATE_IMAGES[idx]} alt={cert.name} loading="lazy" className="mt-1 w-full max-w-[240px] border" /></a>
+                  )}
                 </div>
                 <span className="text-[11px] text-gray-600 font-mono font-bold">{cert.year}</span>
               </div>
